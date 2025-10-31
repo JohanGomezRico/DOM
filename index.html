@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>Document</title>
+
+</head>
+
+<body>
+
+<section class="ejercicio1" > 
+  <h1> Lista de Tareas</h1>
+
+  <div class="contenedor">
+    <input type="text" id="nuevaTarea" placeholder="Escribe una tarea...">
+    <button id="agregarBtn">Agregar tarea</button>
+  </div>
+
+  <ul id="listaTareas"></ul>
+  <p id="mensajeVacio">No hay tareas</p>
+
+</section>
+  <script src="ejercicio01.js"></script>
+
+
+                                 <!--EJERCICIO 2:CAMBIAR TEMA-->
+<section class="ejercicio2">
+  <h2>Cambiar Tema</h2>
+  <button id="botonTema">Cambiar tema</button>
+</section>
+
+<script src="ejercicio02.js"></script>
+
+                      <!-- 🖼️ EJERCICIO 3: GALERÍA CON AMPLIACIÓN -->
+<section class="ejercicio3">
+  <h2> Galería con ampliación</h2>
+
+  <div class="imagen-grande oculto" id="visor">
+    <img id="imagenAmpliada" src="" alt="Imagen ampliada">
+    <button id="cerrarBtn">Cerrar ✖</button>
+  </div>
+
+  <div class="galeria">
+    <img src="assets/img1.jpg" alt="Imagen 1" class="miniatura">
+    <img src="assets/img2.jpg" alt="Imagen 2" class="miniatura">
+    <img src="assets/img3.jpg" alt="Imagen 3" class="miniatura">
+    <img src="assets/img4.jpg" alt="Imagen 4" class="miniatura">
+    <img src="assets/img5.jpg" alt="Imagen 5" class="miniatura">
+  </div>
+</section>
+
+<script src="ejercicio03.js"></script>
+
+
+                             <!-- EJERCICIO 4: RELOJ DIGITAL -->
+<section class="ejercicio4">
+  <h2> Reloj Digital</h2>
+  <div class="reloj" id="reloj"></div>
+</section>
+
+<script src="ejercicio04.js"></script>
+
+
+                           <!-- EJERCICIO 5: JUEGO DE CLIC RÁPIDO -->
+<section class="ejercicio5">
+  <h2>Juego de Clic Rápido</h2>
+  <div class="info-juego">
+    <p>Puntaje: <span id="puntaje">0</span></p>
+    <p>Tiempo: <span id="tiempo">30</span> s</p>
+    <button id="iniciarJuego">Iniciar juego</button>
+  </div>
+  <div class="area-juego" id="areaJuego">
+    <div class="objetivo" id="objetivo"></div>
+  </div>
+  <p id="mensajeFinal" class="oculto"></p>
+</section>
+
+<script src="ejercicio05.js"></script>
+
+                            <!-- EJERCICIO 6: QUIZ INTERACTIVO -->
+ <section class="ejercicio6">
+  <h2> Quiz Interactivo</h2>
+
+  <div class="quiz-wrapper">
+    <div class="quiz-header">
+      <div id="textoPregunta" class="pregunta">Pregunta aquí</div>
+
+      <div class="progreso-contenedor">
+        <div class="progreso-barra" id="barraProgreso"></div>
+      </div>
+
+      <div class="contador">
+        <span id="indiceActual">0</span> / <span id="totalPreguntas">0</span>
+      </div>
+    </div>
+
+    <div id="contenedorOpciones" class="opciones"></div>
+
+    <div id="feedback" class="feedback" aria-live="polite"></div>
+
+    <div id="final" class="final oculto">
+      <p id="resultadoFinal"></p>
+      <button id="reiniciarBtn">Reiniciar Quiz</button>
+    </div>
+  </div>
+</section>
+
+<script src="ejercicio06.js"></script>
+
+
+                            <!-- Ejercicio 7 -->
+<section class="ejercicio7">
+  <h2>Formulario con Validación</h2>
+
+  <form id="formulario">
+    <div class="campo">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" />
+      <small class="error"></small>
+    </div>
+
+    <div class="campo">
+      <label for="correo">Correo:</label>
+      <input type="email" id="correo" />
+      <small class="error"></small>
+    </div>
+
+    <div class="campo">
+      <label for="password">Contraseña:</label>
+      <input type="password" id="password" />
+      <small class="error"></small>
+    </div>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<script src="ejercicio07.js"></script>
+
+
+                                <!-- EJERCICIO 8: QUIZ INTERACTIVO -->
+
+<section class="ejercicio8">
+  <h2>Calculadora Simple</h2>
+
+  <div class="calculadora">
+    <input type="text" id="pantalla" readonly />
+    <div class="botones">
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button>/</button>
+
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button>*</button>
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>-</button>
+
+      <button>0</button>
+      <button>C</button>
+      <button>=</button>
+      <button>+</button>
+    </div>
+  </div>
+</section>
+
+<script src="ejercicio08.js"></script>
+
+
+                                 <!-- EJERCICIO 9: TEXTO MAGICO -->
+
+<section class="ejercicio9">
+  <h2>Texto Mágico</h2>
+
+  <div class="texto-magico">
+    <input type="text" id="entradaTexto" placeholder="Escribe algo mágico..." />
+    <p id="salidaTexto"></p>
+  </div>
+</section>
+
+<script src="ejercicio09.js"></script>
+
+
+                             <!-- EJERCICIO 10: MUNÚ DESPLEGABLE DINAMICO -->
+
+<section class="ejercicio10">
+  <h2>Menú Desplegable Dinámico</h2>
+
+  <nav class="menu" aria-label="Menú principal">
+    <div class="menu-item">
+      <button class="menu-btn" aria-expanded="false">🍔 Comidas</button>
+      <ul class="submenu" aria-hidden="true">
+        <li>Pizza</li>
+        <li>Hamburguesa</li>
+        <li>Pasta</li>
+      </ul>
+    </div>
+
+    <div class="menu-item">
+      <button class="menu-btn" aria-expanded="false">🍹 Bebidas</button>
+      <ul class="submenu" aria-hidden="true">
+        <li>Jugo</li>
+        <li>Gaseosa</li>
+        <li>Café</li>
+      </ul>
+    </div>
+
+    <div class="menu-item">
+      <button class="menu-btn" aria-expanded="false">🍰 Postres</button>
+      <ul class="submenu" aria-hidden="true">
+        <li>Helado</li>
+        <li>Tiramisú</li>
+        <li>Flan</li>
+      </ul>
+    </div>
+  </nav>
+</section>
+
+<script src="ejercicio10.js"></script>
+
+
+
+</body>
+</html>
